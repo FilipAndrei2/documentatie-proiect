@@ -5,7 +5,7 @@
 - **Facultatea**: Automatica si Calculatoare  
 - **Universitatea**: Universitatea Tehnica „Gheorghe Asachi” din Iasi  
 - **Specializarea**: Calculatoare si Tehnologia Informatiei  
-- **Disciplina**: Sisteme de Operare si Concurenta (SOC)  
+- **Disciplina**: Structura si Organizarea Calculatoarelor
 - **Student**: Andrei-Robert Filip  
 - **Grupa**: 1309B  
 - **An de studiu**: III  
@@ -137,6 +137,7 @@ Valori returnate:
 - `1` - contitia este adevarata
 - `0` - conditia este falsa
 - `-1` - eroare (divizor egal cu zero)
+
 ---
 
 ```c
@@ -150,19 +151,23 @@ __root int16_t dividedBy(int16_t num, int16_t div)
     retur n ((num % div) == 0) 
 }
 ```
+
 ---
 
 ## 8  Modulul ASM - Main_Asm
 
 ### 8.1 Descriere generala
 
-Modulul Main_Asm cuprinde punctul de intrare al programului, functia `main`. Modulul demonstreaza interoperabilitatea cu limbajul `C`, prin apelarea celor doua functii definite in modulul Lib_C.
+Modulul Main_Asm cuprinde punctul de intrare al programului, functia `main`. 
+Modulul demonstreaza interoperabilitatea cu limbajul `C`, prin apelarea celor doua functii definite in modulul Lib_C.
+
 ---
 
 ### 8.2 Functia main
 
-Functia main incarca parametrii si apeleaza cele doua functii, `modulo` si `dividedBy`. Conform [AVR Calling Convention](https://www.nongnu.org/avr-libc/user-manual/FAQ.html#faq_reg_usage), primul parametru este incarcat in registrii R16 (low byte) si R17 (high byte), iar al doilea parametru in registrii R18 (low byte) si R19 (hish byte). Rezultatul apelului se afla in registrii R16, R17.
----
+Functia main incarca parametrii si apeleaza cele doua functii, `modulo` si `dividedBy`. Conform [AVR Calling Convention](https://www.nongnu.org/avr-libc/user-manual/FAQ.html#faq_reg_usage), primul parametru este incarcat in registrii R16 (low byte) si R17 (high byte), iar al doilea parametru in registrii R18 (low byte) si R19 (high byte). 
+
+Rezultatul apelului se afla in registrii R16, R17.
 
 ```asm
 main:
@@ -190,9 +195,11 @@ main:
  loop:
         RJMP    loop
         END
-
 ```
-## Linkuri externe
+
+---
+
+## 8.3 Linkuri externe
 - [IAR Embedded Workbench](https://www.iar.com/embedded-development-tools/iar-embedded-workbench)
 - [IAR GCC C/C++ Compiler](https://wwwfiles.iar.com/AVR/webic/doc/EWAVR_CompilerGuide.pdf)
 - [IAR Assembler](https://wwwfiles.iar.com/arm/webic/doc/ewarm_assemblerreference.enu.pdf)
