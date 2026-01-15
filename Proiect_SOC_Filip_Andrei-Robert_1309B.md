@@ -132,11 +132,11 @@ __root int16_t modulo(int16_t lhs, int16_t rhs)
 
 ### 7.3 Functia `dividedBy`
 
-    Functia `dividedBy(num, div)` verifica daca `num` este multiplul de `div`.
-    Valori returnate:
-    - `1` - contitia este adevarata
-    - `0` - conditia este falsa
-    - `-1` - eroare (divizor egal cu zero)
+Functia `dividedBy(num, div)` verifica daca `num` este multiplul de `div`.
+Valori returnate:
+- `1` - contitia este adevarata
+- `0` - conditia este falsa
+- `-1` - eroare (divizor egal cu zero)
 ---
 
 ```c
@@ -152,11 +152,11 @@ __root int16_t dividedBy(int16_t num, int16_t div)
 ```
 
 ## Modulul ASM
-    Modulul Main_Asm cuprinde punctul de intrare al programului, functia `main`. Modulul demonstreaza interoperabilitatea cu limbajul `C`, prin apelarea celor doua functii definite in modulul Lib_C.
+Modulul Main_Asm cuprinde punctul de intrare al programului, functia `main`. Modulul demonstreaza interoperabilitatea cu limbajul `C`, prin apelarea celor doua functii definite in modulul Lib_C.
 ---
 
 ### Functia main
-    Functia main incarca parametrii si apeleaza cele doua functii, `modulo` si `dividedBy`. Conform [AVR Calling Convention](https://www.nongnu.org/avr-libc/user-manual/FAQ.html#faq_reg_usage), primul parametru este incarcat in registrii R16 (low byte) si R17 (high byte), iar al doilea parametru in registrii R18 (low byte) si R19 (hish byte). Rezultatul apelului se afla in registrii R16, R17.
+Functia main incarca parametrii si apeleaza cele doua functii, `modulo` si `dividedBy`. Conform [AVR Calling Convention](https://www.nongnu.org/avr-libc/user-manual/FAQ.html#faq_reg_usage), primul parametru este incarcat in registrii R16 (low byte) si R17 (high byte), iar al doilea parametru in registrii R18 (low byte) si R19 (hish byte). Rezultatul apelului se afla in registrii R16, R17.
 ---
 
 ```asm
