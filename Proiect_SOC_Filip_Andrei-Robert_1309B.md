@@ -150,12 +150,17 @@ __root int16_t dividedBy(int16_t num, int16_t div)
     retur n ((num % div) == 0) 
 }
 ```
+---
 
-## Modulul ASM
+## 8  Modulul ASM - Main_Asm
+
+### 8.1 Descriere generala
+
 Modulul Main_Asm cuprinde punctul de intrare al programului, functia `main`. Modulul demonstreaza interoperabilitatea cu limbajul `C`, prin apelarea celor doua functii definite in modulul Lib_C.
 ---
 
-### Functia main
+### 8.2 Functia main
+
 Functia main incarca parametrii si apeleaza cele doua functii, `modulo` si `dividedBy`. Conform [AVR Calling Convention](https://www.nongnu.org/avr-libc/user-manual/FAQ.html#faq_reg_usage), primul parametru este incarcat in registrii R16 (low byte) si R17 (high byte), iar al doilea parametru in registrii R18 (low byte) si R19 (hish byte). Rezultatul apelului se afla in registrii R16, R17.
 ---
 
