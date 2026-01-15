@@ -1,0 +1,32 @@
+
+        PUBLIC  main
+        EXTERN  modulo
+        EXTERN  dividedBy
+        
+        RSEG    CODE
+        
+main:
+
+        ; Param 1
+        LDI     R16, 15         ; lowest byte
+        LDI     R17,  0         ; highest byte 
+
+        ; Param 2
+        LDI     R18, 4          ; lowest byte
+        LDI     R19, 0          ; highest byte
+
+        CALL   modulo           ; Rezulatul se afla in r16,r17
+
+        ; Param 1
+        LDI     R16, 65         ; lowest byte
+        LDI     R17,  0         ; highest byte 
+
+        ; Param 2
+        LDI     R18, 5          ; lowest byte
+        LDI     R19, 0          ; highest byte
+
+        CALL    dividedBy
+        
+ loop:
+        RJMP    loop
+        END
